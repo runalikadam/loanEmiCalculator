@@ -83,7 +83,7 @@ const EmiCalculator = () => {
           <div className="col-12 col-md-8 col-lg-6 mx-auto">
             <div className="card shadow-sm">
               <div className="card-header">
-                <h3 className="text-start  fw-bold">EMI Loan Calculator</h3>
+                <h3 className="text-start  fw-bold">Loan EMI Calculator</h3>
               </div>
 
               <div className="card-body p-4">
